@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #2b5215, #020617);
+  color: white;
+  height: 100vh;
+  overflow: hidden;
+}
+/* APP LAYOUT */
+.app {
+  display: flex;
+  height: 100vh;
+}
+/* LEFT PANEL */
+.left-panel {
+  width: 30%;
+  padding: 30px;
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.05);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+.left-panel h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+/* INPUT */
+input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: rgb(37, 126, 37);
+  font-size: 1rem;
+}
+/* FAVORITES */
+.favorites {
+  margin-top: 40px;
+}
+.favorites li {
+  list-style: none;
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 20px;
+  background: rgba(90, 36, 36, 0.08);
+  cursor: pointer;
+  transition: 0.3s;
+}
+.favorites li:hover {
+  background: rgba(255,255,255,0.2);
+}
+/* RIGHT PANEL */
+.right-panel {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+}
+/* RESULT DISPLAY */
+.word-title {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+.phonetic {
+  opacity: 0.6;
+  margin-bottom: 20px;
+}
+/* DEFINITIONS */
+.definition {
+  margin-bottom: 25px;
+}
+.definition h4 {
+  margin-bottom: 5px;
+  color: #38bdf8;
+}
+/* SYNONYMS */
+.synonyms span {
+  display: inline-block;
+  margin: 4px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: rgba(56,189,248,0.2);
+  font-size: 0.85rem;
+}
+/* BUTTONS */
+.actions {
+  margin-top: 20px;
+}
+button {
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: none;
+  margin-right: 10px;
+  cursor: pointer;
+}
+.listen {
+  background: #22c55e;
+}
+.save {
+  background: #facc15;
+}
+/* ERROR */
+#error {
+  color: #f87171;
+  margin-top: 10px;
+}
+/* EMPTY STATE */
+.empty-state {
+  opacity: 0.4;
+  font-size: 1.2rem;
+}
